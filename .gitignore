@@ -1,24 +1,39 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 *.pyo
 *.pyd
-
-# Virtual env
-.venv/
+env/
 venv/
+.venv/
 
-# Editor / OS
+# Logs
+*.log
+
+# IDEs
 .vscode/
 .idea/
+
+# System
 .DS_Store
+Thumbs.db
 
-# Env files
+# Secrets / env
 .env
-config/*.env
+.env.* 
+secrets.*
+*.pem
+*.key
 
-# Demo video or large files (exclude explicit demo video; keep audio small)
-demo/*.mp4
-demo/*.mov
+# Build / dist
+build/
+dist/
+*.egg-info/
 
+# Node
+node_modules/
+
+# Large media (use git lfs instead)
+*.mp4
+*.zip
 
