@@ -1,0 +1,42 @@
+﻿DEMO SCENARIO — VOICE COMMANDS
+
+1. "Open Notepad"
+   → Notepad opens
+
+2. "Open Excel"
+   → Excel opens
+
+3. "Open VS Code"
+   → VS Code opens
+
+4. "Open browser"
+   → Edge or Chrome opens
+
+5. "Open Gmail"
+   → Gmail opens in browser
+
+6. "Open YouTube"
+   → YouTube opens in browser
+
+7. "Open dashboard"
+   → Company website opens in browser
+
+8. "What is the time"
+   → Assistant speaks current time
+
+9. "Create folder"
+   → Folder created (stub)
+
+10. "Clean downloads"
+   → Assistant asks for confirmation
+   → User says YES
+   → Downloads cleaned (stub)
+
+11. "Play music"
+   → Music starts (stub)
+
+12. "Exit"
+   → Assistant stops listening
+
+13. Unknown command test
+   → Assistant responds with error message

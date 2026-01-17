@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Env files
+.env
+config/*.env
+
+# Demo video or large files (exclude explicit demo video; keep audio small)
+demo/*.mp4
+demo/*.mov
+
+
